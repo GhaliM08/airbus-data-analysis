@@ -1,0 +1,18 @@
+-- جداول Power BI: Deliveries2026 (ورقة التسليمات_2026) , Models (الطرازات) , Annual (سنوي_2006_2025) , CountryFleet (الدول_والأسطول)
+-- العلاقة: 'Models'[الطراز] 1 ---> * Deliveries2026[الطراز]
+
+Total Delivered = SUM ( Deliveries2026[عدد الطائرات] )
+
+A320 Share = DIVIDE ( CALCULATE ( [Total Delivered], Deliveries2026[العائلة] = "A320 Family" ), [Total Delivered] )
+
+Lessor Share = DIVIDE ( CALCULATE ( [Total Delivered], Deliveries2026[نوع التسليم] = "عبر شركة تأجير" ), [Total Delivered] )
+
+Backlog = SUM ( 'Models'[المتبقي للتسليم] )
+
+Deliveries 2025 = CALCULATE ( SUM ( Annual[التسليمات] ), Annual[السنة] = 2025 )
+
+Years To Clear = DIVIDE ( [Backlog], [Deliveries 2025] )
+
+Country Backlog = SUM ( CountryFleet[الطلبيات] ) - SUM ( CountryFleet[التسليمات] )
+
+-- القيم المتوقعة: 621 | 77.8% | 22.1% | 9,436 | 793 | 11.9
