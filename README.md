@@ -33,7 +33,7 @@ Excel (تنظيف) ← Power BI (Power Query + DAX + داشبورد) ← عرض 
 |---|---|
 | `data/Ghali_Data.xlsx` | البيانات بعد التجهيز + المصدر + سجل التنظيف |
 | `data/Airbus_Deliveries_2026_raw.xlsx` | البيانات الخام قبل التنظيف |
-| `powerbi/Ghali_Dashboard.pbix` | لوحة Power BI |
+| `powerbi/Airbus_Dashboard.pbix` | لوحة Power BI |
 | `powerbi/DAX.txt` | معادلات DAX |
 | `powerbi/airbus-theme.json` | ثيم الألوان |
 | `presentation/Ghali_Presentation.pdf` | العرض التقديمي |
